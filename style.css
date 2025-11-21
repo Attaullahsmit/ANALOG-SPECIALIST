@@ -1,0 +1,56 @@
+/* HEADER */
+header {
+    background-color: #336699;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+/* NAV BAR */
+nav {
+    background-color: #003366;
+    padding: 15px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+
+    padding: 10px 40px;     /* increases clickable area */
+    display: inline-block;
+
+    letter-spacing: 1px;    /* optional: makes text cleaner */
+}
+
+/* Spread links evenly like the image width */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 60px;              /* space between Home, Gallery, About, Contact */
+}
+
+/* IMAGES SECTION */
+.image-box {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.image-box img {
+    width: 80%;              /* same width area as bottom paragraph */
+    max-width: 900px;        /* keeps it from becoming too huge */
+    height: auto;            /* keeps correct proportion */
+    border: 3px solid black;
+    margin-top: 20px;
+}
+/* BOTTOM PARAGRAPH */
+.bottom-para {
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 18px;
+}
